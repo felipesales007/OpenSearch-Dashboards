@@ -1,0 +1,38 @@
+// main color changes
+$euiColorPrimary: #5e72e4;
+$euiColorPrimaryText: #ffffff;
+$euiColorAccent: #00C7A7;
+$euiColorSuccess: #16A34A;
+$euiColorWarning: #FFB020;
+$euiColorDanger: #E0243D;
+$euiColorGhost: #F6F8FB;
+
+$euiTextColor: #0F2733;
+$euiSubduedTextColor: #6B7280;
+
+// overall background updated to soften the visuals
+$euiBodyBackground: #f5f7ff;
+$euiPageBackground: #f7f9fb;
+$euiPanelBackground: #FFFFFF;
+$euiDisabledColor: #D0D7DE;
+$euiPageBackgroundColor: #f5f7ff;
+
+// more pronounced borders and shadows
+$euiBorderColor: rgba($euiColorPrimary, 0.10);
+$euiBorderThin: 1px;
+$euiBorderThick: 2px;
+$euiBorderRadiusSmall: 10px;
+$euiBorderRadiusMedium: 18px;
+$euiBorderRadiusLarge: 20px;
+
+$euiBoxShadowSmall: 0 6px 18px rgba(16,24,40,0.06);
+$euiBoxShadowMedium: 0 18px 42px rgba(16,24,40,0.10);
+$euiBoxShadowLarge: 0 30px 80px rgba(16,24,40,0.14);
+
+// typography
+$euiFontFamily: "Poppins", "Inter", "Helvetica Neue", Arial, sans-serif;
+
+// more rounded buttons
+$custom-button-radius: 20px;
+$custom-button-padding-vertical: 10px;
+$custom-button-padding-horizontal: 18px;
