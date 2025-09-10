@@ -1,0 +1,116 @@
+// remove underline from links and buttons
+a,
+a:visited,
+.euiLink {
+    text-decoration: none;
+    -webkit-tap-highlight-color: transparent;
+}
+
+a:hover,
+.euiLink:hover,
+button:hover,
+.euiButton:hover,
+.euiListGroupItem__button:hover,
+.euiNavDrawerMenuItem__button:hover,
+.homSolutionPanel:hover,
+.euiFlexItem:hover {
+    text-decoration: none !important;
+    outline: none;
+}
+
+// global styling
+html, body {
+    color: $euiTextColor;
+    font-family: $euiFontFamily;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: linear-gradient(180deg, rgba($euiColorPrimary, 0.02) 0%, $euiBodyBackground 100%);
+}
+
+// rounded buttons
+.euiButton,
+.euiButton--primary,
+.euiButton--ghost,
+.euiButton--filled,
+.euiButton--empty {
+    border-radius: $custom-button-radius !important;
+    padding: $custom-button-padding-vertical $custom-button-padding-horizontal !important;
+    font-family: $euiFontFamily;
+    transition: box-shadow 160ms ease, transform 160ms ease;
+    border: none;
+}
+
+// primary button with new color and subtle shadow
+.euiButton--primary {
+    background-color: $euiColorPrimary !important;
+    color: $euiColorPrimaryText !important;
+    box-shadow: 0 10px 30px rgba($euiColorPrimary, 0.12);
+    border: none !important;
+}
+
+.euiButton--primary:hover,
+.euiButton--primary:focus {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 48px rgba($euiColorPrimary, 0.14);
+}
+
+.euiLink,
+.euiButtonEmpty,
+.euiButtonIcon,
+.euiSuperDatePicker__prettyFormatLink {
+    color: $euiColorPrimary !important;
+}
+
+// inputs and selects with more rounded corners and elegant focus
+.euiFieldText,
+.euiSelect,
+.euiTextarea {
+    border-radius: $euiBorderRadiusSmall;
+    border: $euiBorderThin solid $euiBorderColor;
+    transition: box-shadow 140ms ease, border-color 140ms ease;
+}
+.euiFieldText:focus,
+.euiSelect:focus,
+.euiTextarea:focus,
+.euiTextArea--compressed:focus {
+    box-shadow: 0 8px 24px rgba($euiColorPrimary, 0.06);
+    border-color: rgba($euiColorPrimary, 0.22);
+    outline: none;
+}
+
+// highlight borders on smaller items (chips, badges, inputs)
+.euiBadge,
+.euiAvatar,
+.euiPanel__header,
+.euiCardHeader {
+    border: 1px solid rgba($euiColorPrimary, 0.06);
+}
+
+// badges and statuses with subtle visual update
+.euiBadge--success { background-color: rgba($euiColorSuccess, 0.06); color: $euiColorSuccess; border-color: rgba($euiColorSuccess, 0.12); }
+.euiBadge--warning { background-color: rgba($euiColorWarning, 0.06); color: $euiColorWarning; border-color: rgba($euiColorWarning, 0.12); }
+
+// global transitions to smooth interactions
+button, a, input, select, textarea {
+    transition: all 150ms ease;
+}
+
+.euiFlyout__closeButton {
+    color: $euiColorPrimaryText !important;
+}
+
+.euiCollapsibleNav {
+    top: 0 !important;
+}
+
+.euiOverlayMask {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    backdrop-filter: blur(5px);
+    background-color: transparent;
+    z-index: 1;
+}
