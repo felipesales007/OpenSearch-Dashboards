@@ -13,7 +13,15 @@ button:hover,
 .euiListGroupItem__button:hover,
 .euiNavDrawerMenuItem__button:hover,
 .homSolutionPanel:hover,
-.euiFlexItem:hover {
+.euiFlexItem:hover,
+.homSolutionPanel:hover .homSolutionPanel__title,
+.homSolutionPanel:focus .homSolutionPanel__title,
+.euiCard.euiCard--isClickable:focus .euiCard__title, 
+.euiCard.euiCard--isClickable:focus .euiCard__titleAnchor, 
+.euiCard.euiCard--isClickable:focus .euiCard__titleButton, 
+.euiCard.euiCard--isClickable:hover .euiCard__title, 
+.euiCard.euiCard--isClickable:hover .euiCard__titleAnchor, 
+.euiCard.euiCard--isClickable:hover .euiCard__titleButton {
     text-decoration: none !important;
     outline: none;
 }
